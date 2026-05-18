@@ -1,0 +1,1 @@
+![PlantUML diagramma](images/plantuml-piemers.png)
