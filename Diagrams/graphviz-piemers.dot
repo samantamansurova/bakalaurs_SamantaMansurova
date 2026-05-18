@@ -1,0 +1,4 @@
+digraph G {
+    Mermaid -> GitHub [label="Hello"];
+    GitHub -> Mermaid [label="Hi"];
+}

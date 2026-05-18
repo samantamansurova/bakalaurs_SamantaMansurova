@@ -1,0 +1,4 @@
+@startuml
+PlantUML -> GitHub : Hello
+PlantUML <- GitHub : Hi
+@enduml
